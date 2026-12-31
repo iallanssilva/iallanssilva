@@ -1,16 +1,18 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Iallan Silva: segurança da informação, desenvolvimento, gestão e mídias digitais">
+</picture>
 
-<!--
-**iallanssilva/iallanssilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com segurança da informação, desenvolvimento de sistemas e mídias digitais. Falo inglês fluente.
 
-Here are some ideas to get you started:
+<a href="https://iallansilva.com.br"><img src="assets/site.svg" height="38" alt="Site"></a>
+<a href="https://www.linkedin.com/in/iallan-silva/"><img src="assets/linkedin.svg" height="38" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/iallansilva/"><img src="assets/instagram.svg" height="38" alt="Instagram"></a>
+<a href="https://t.me/iallanssilva"><img src="assets/telegram.svg" height="38" alt="Telegram"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="TypeScript, JavaScript, Python, FastAPI, Java, HTML, CSS, Git">
+</picture>
