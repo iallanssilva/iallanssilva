@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Iallan Silva: segurança da informação, desenvolvimento, gestão e mídias digitais">
 </picture>
 
-Trabalho com segurança da informação, desenvolvimento de sistemas e mídias digitais. Falo inglês fluente.
+### Penso como quem ataca. Trabalho para quem defende.
 
 <a href="https://iallansilva.com.br"><img src="assets/site.svg" height="38" alt="Site"></a>
 <a href="https://www.linkedin.com/in/iallan-silva/"><img src="assets/linkedin.svg" height="38" alt="LinkedIn"></a>
